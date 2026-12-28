@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "windows": [
+    {
+      "id": "node115-exchange-set-funding-params-2c43530",
+      "component": "exchange",
+      "target": "node115",
+      "start": 46413104,
+      "end": 46415600,
+      "label": "Exchange<SimAux>::set_funding_params (perp_dexs +0x3ac0, 32-bit PC-relative switch table, caller 0x2c47660) (0x2c43530)",
+      "source_kind": "Clean-room offline Rust 1.95.0 ThinLTO rebuild (stand-in types/callees)",
+      "boundary_basis": "Complete node #115 .text FDE (2,496 B), exact unwind program & LSDA (14 sites), all 46 relocation fields, GOT slots, .rodata/.data.rel.ro tables, and 3 inbound caller sites verified",
+      "target_body_sha256": "672bf00722587a1d1fcc6f7d6896bdb41efe5e9eb1ff33e86288a3a943eba00c",
+      "evidence": "research/work-items/RE-010-i3919-exchange-funding-params-115/records.json",
+      "source": {
+        "path": "research/work-items/RE-010-i3919-exchange-funding-params-115/bodies.bin",
+        "encoding": "binary",
+        "offset": 0,
+        "length": 2496,
+        "body_sha256": "55cba1307428831d60063664c21ce9529c8f23ff8bae10aac23d43529034cbc6"
+      },
+      "relocations": {
+        "path": "research/work-items/RE-010-i3919-exchange-funding-params-115/records.json",
+        "pointer": [
+          "records",
+          0,
+          "relocations"
+        ]
+      }
+    },
+    {
+      "id": "node115-exchange-set-funding-params-55a47f0",
+      "component": "exchange",
+      "target": "node115",
+      "start": 89802736,
+      "end": 89805232,
+      "label": "Exchange<SimAux>::set_funding_params (perp_dexs +0x3ac0, shared 64-bit .data.rel.ro switch table, caller 0x55b2720) (0x55a47f0)",
+      "source_kind": "Clean-room offline Rust 1.95.0 ThinLTO rebuild (stand-in types/callees)",
+      "boundary_basis": "Complete node #115 .text FDE (2,496 B), exact unwind program & LSDA (14 sites), all 46 relocation fields, GOT slots, .rodata/.data.rel.ro tables, and 3 inbound caller sites verified",
+      "target_body_sha256": "254396abe6d28ea283104730ce95eb2fbddd4e63913ed790e36a3ef04f94a537",
+      "evidence": "research/work-items/RE-010-i3919-exchange-funding-params-115/records.json",
+      "source": {
+        "path": "research/work-items/RE-010-i3919-exchange-funding-params-115/bodies.bin",
+        "encoding": "binary",
+        "offset": 2496,
+        "length": 2496,
+        "body_sha256": "d32c7de8dc0683a18655fbd5321d80f1d9d99d3d492c2c93d3457b2a97245368"
+      },
+      "relocations": {
+        "path": "research/work-items/RE-010-i3919-exchange-funding-params-115/records.json",
+        "pointer": [
+          "records",
+          1,
+          "relocations"
+        ]
+      }
+    },
+    {
+      "id": "node115-exchange-set-funding-params-55a51b0",
+      "component": "exchange",
+      "target": "node115",
+      "start": 89805232,
+      "end": 89807728,
+      "label": "Exchange<LiveAux>::set_funding_params (perp_dexs +0x4630, shared 64-bit .data.rel.ro switch table, caller 0x55aca20) (0x55a51b0)",
+      "source_kind": "Clean-room offline Rust 1.95.0 ThinLTO rebuild (stand-in types/callees)",
+      "boundary_basis": "Complete node #115 .text FDE (2,496 B), exact unwind program & LSDA (14 sites), all 46 relocation fields, GOT slots, .rodata/.data.rel.ro tables, and 3 inbound caller sites verified",
+      "target_body_sha256": "5a6ea7f4c54ba86a32dfa4b0497d6438c44c9a0401eafa06035c020bd361e011",
+      "evidence": "research/work-items/RE-010-i3919-exchange-funding-params-115/records.json",
+      "source": {
+        "path": "research/work-items/RE-010-i3919-exchange-funding-params-115/bodies.bin",
+        "encoding": "binary",
+        "offset": 4992,
+        "length": 2496,
+        "body_sha256": "7f6103335797d660fb2ea232a8d6f818dbe20b43029da08cd9a38717be170215"
+      },
+      "relocations": {
+        "path": "research/work-items/RE-010-i3919-exchange-funding-params-115/records.json",
+        "pointer": [
+          "records",
+          2,
+          "relocations"
+        ]
+      }
+    }
+  ]
+}

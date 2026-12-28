@@ -1,0 +1,8 @@
+node115_sha256=a6e2897cd051213d004802deca416e8eca62b7a8278fa39f249e98c3867b5301
+bodies_sha256=4cde95fba04b50bac032de2fe0cb541231039db8062945f9ae05acb8aa9a40a3 total_bytes=7488
+twin=sim1 va=0x2c43530..0x2c43ef0 bytes=2496 non_reloc=2312/2312 raw_equal=2316/2496 relocs=46 unwind=equal:3feea7a0edd0897f fde=84 lsda=93/14
+twin=sim2 va=0x55a47f0..0x55a51b0 bytes=2496 non_reloc=2312/2312 raw_equal=2345/2496 relocs=46 unwind=equal:96fa67309b2aae0c fde=84 lsda=93/14
+twin=live va=0x55a51b0..0x55a5b70 bytes=2496 non_reloc=2312/2312 raw_equal=2344/2496 relocs=46 unwind=equal:96fa67309b2aae0c fde=84 lsda=93/14
+rebuild_reproducibility=2/2_identical_and_matches_committed
+replay_controls=cross_twin_swaps_rejected:6 extent_reloc_unwind_got_lfs_controls:pass non_reloc_flips_rejected:6936
+compiled_controls=compiled_unwind_corruptions_rejected:6 live_aux_0xb78_non_reloc_diffs:2 multiplier_11_rodata_rejected:True

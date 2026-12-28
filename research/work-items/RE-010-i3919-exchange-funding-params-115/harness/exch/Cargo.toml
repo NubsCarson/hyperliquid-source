@@ -1,0 +1,15 @@
+[package]
+name = "exch"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[features]
+default = []
+live = []
+
+[dependencies]
+jem_abi = { path = "../jem_abi" }
+base_l1map = { path = "../base_l1map" }
+l1err = { path = "../l1err" }
+ext = { path = "../ext" }
