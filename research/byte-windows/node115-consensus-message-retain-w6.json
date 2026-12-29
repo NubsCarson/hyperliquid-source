@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "windows": [
+    {
+      "id": "node115-consensus-message-retain-2317b10",
+      "component": "consensus",
+      "target": "node115",
+      "start": 36797200,
+      "end": 36797870,
+      "label": "consensus Vec<Message>::retain filtering 9-variant 376-byte messages by has_stake_in_round and cached_arguments (0x2317b10)",
+      "target_body_sha256": "239bd793cc932017ea663f8f56e7b76458082e81c7ce4aed4e017a5e6b286f70",
+      "source": {
+        "path": "research/work-items/RE-008-i3910-consensus-message-retain-w6/bodies.bin",
+        "encoding": "binary",
+        "offset": 0,
+        "length": 670,
+        "body_sha256": "28269daf075bc81d782cdb5578b7e7a09d3836588d54ac804410545f202fc1fd"
+      },
+      "source_kind": "first-party clean-room rebuild",
+      "boundary_basis": "Complete node #115 .eh_frame FDE (0x2317b10..0x2317dae, 670 B) matched by zero-crate rustc 1.95.0 ThinLTO rebuild with 606/606 non-relocation bytes equal, 16/16 relocation destinations and both 9-entry .rodata jump tables audited, and equal .eh_frame/LSDA unwind",
+      "evidence": "research/work-items/RE-008-i3910-consensus-message-retain-w6/records.json",
+      "relocations": {
+        "path": "research/work-items/RE-008-i3910-consensus-message-retain-w6/records.json",
+        "pointer": [
+          "windows",
+          0,
+          "relocations"
+        ]
+      },
+      "unwind": {
+        "result": "equal",
+        "record": "8e6bab9973d164f5",
+        "fde_bytes": 80,
+        "lsda_bytes": 44,
+        "evidence": "research/work-items/RE-008-i3910-consensus-message-retain-w6/records.json",
+        "symbol": "_ZN5alloc3vec16Vec$LT$T$C$A$GT$6retain17h2b4c9ceaa9398090E"
+      }
+    }
+  ]
+}
